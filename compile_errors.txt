@@ -1,0 +1,2 @@
+src/app/api/exams/parse/route.ts(4,8): error TS1192: Module '"C:/Users/Blessing Orodi/Desktop/edu--mind/node_modules/pdf-parse/dist/pdf-parse/esm/index"' has no default export.
+src/app/teacher/marks/page.tsx(313,21): error TS2304: Cannot find name 'EmptyState'.
